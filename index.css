@@ -1,0 +1,29 @@
+div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    h1{
+        color: palevioletred;
+    }
+    img{
+        height: 80px;
+        width: 80px;
+        border-radius: 50%;
+
+    }
+}
+main{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: justify;
+    p{
+        color: black
+    }
+    img{
+        height: 190px;
+        width: 190px;
+        border: 2px solid cornflowerblue;
+        border-radius: 50%;
+    }
+}

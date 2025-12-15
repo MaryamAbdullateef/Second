@@ -1,0 +1,46 @@
+.general{
+    float: right;
+}
+
+.cover{
+    display: flex;
+    gap: 10px;
+
+}
+.parent img{
+    border-radius: 50%;
+    height: 70px;
+    width: 70px;
+    
+    
+
+}
+.second img{
+     border-radius: 50%;
+     height: 70px;
+     width: 70px;
+    }
+    .third img{
+        border-radius: 50%;
+        height: 70px;
+        width: 70px;
+        margin-left: 50px;
+        
+    }
+
+
+    
+.info{
+    flex: 1px;
+    text-align: justify;
+    padding-right: 25px;
+    h1{
+        color: blue;
+        font-size: 17px;
+        font-weight: 200px;
+        font-family: sans-serif, Roboto, Consolas;
+        p{
+      color: aqua;
+        }
+    }
+}
